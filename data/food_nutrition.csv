@@ -1,0 +1,51 @@
+food_name,synonyms,energy_kcal,protein_g,fat_g
+rice,"white rice, boiled rice",130,2.7,0.3
+roti,chapati,120,3.0,1.0
+idli,steamed idli,70,2.0,0.5
+dosa,"masala dosa, dosa",150,3.0,5.0
+samosa,samosa,262,5.0,14.0
+chicken curry,"chicken gravy, curry",220,25.0,10.0
+paneer,cottage cheese,265,18.0,20.0
+dal,"lentil soup, dal",170,9.0,3.0
+biryani,"chicken biryani, mutton biryani",290,12.0,14.0
+egg,"boiled egg, fried egg, omelette",155,13.0,11.0
+fish curry,fish masala,200,22.0,8.0
+pulao,pilaf,250,8.0,10.0
+naan,naan bread,300,9.0,8.0
+paratha,paratha,210,4.0,12.0
+aloo gobi,"potato cauliflower, aloo gobi",180,4.0,7.0
+chole,"chickpea curry, chole",350,15.0,9.0
+rajma,"kidney bean curry, rajma",340,13.0,1.0
+salad,vegetable salad,50,2.0,0.3
+soup,vegetable soup,80,3.0,2.0
+fruit salad,mixed fruit salad,120,2.0,1.0
+milk,"cow milk, dairy milk",42,3.4,1.0
+curd,"yogurt, dahi",98,3.5,4.3
+lassi,buttermilk drink,150,4.0,3.0
+chai,"tea, masala chai",60,1.0,2.0
+coffee,black coffee,2,0.0,0.0
+bread,sandwich bread,80,3.0,1.0
+butter,"margarine, butter",102,0.1,11.5
+cheese,"cheddar, mozzarella, cheese",113,6.0,9.0
+pasta,"spaghetti, macaroni",131,5.0,1.1
+pizza,"pizza, pie",266,11.0,10.0
+burger,"hamburger, cheeseburger",295,17.0,12.0
+fries,"french fries, chips",312,3.4,15.0
+sandwich,"sub, sandwich",250,12.0,10.0
+hotdog,"hot dog, frankfurter",150,5.0,13.0
+cake,"birthday cake, dessert",350,4.0,16.0
+ice cream,"ice-cream, frozen dessert",207,3.5,11.0
+donut,"doughnut, donut",260,4.0,14.0
+muffin,"cupcake, muffin",377,6.0,16.0
+brownie,"chocolate brownie, brownie",230,2.0,10.0
+cookies,"biscuit, cookies",150,2.0,8.0
+bagel,bagel,289,10.0,1.5
+cereal,"breakfast cereal, oats",120,2.0,0.5
+oatmeal,"oats, porridge",68,2.4,1.4
+granola,granola,200,5.0,7.0
+pancakes,"flapjacks, pancakes",175,5.0,3.0
+waffles,waffles,200,6.0,5.0
+smoothie,"fruit smoothie, shake",180,3.0,2.0
+juice,"orange juice, fruit juice",112,1.0,0.0
+water,drinking water,0,0.0,0.0
+energy drink,"sports drink, energy drink",110,0.0,0.0
